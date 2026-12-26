@@ -9,7 +9,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: technic960183/repo-size-guardian@main
+      - uses: technic960183/repo-size-guardian@pr-comment
         with:
           policy_path: ".github/repo-size-guardian.yml"
           fail_on: "error"
+          upload_report: true
