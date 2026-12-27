@@ -4688,3 +4688,5 @@ void Output_HDF5_UserPara_Template( HDF5_Output_t *HDF5_UserPara )
 
 
 #endif // #ifdef SUPPORT_HDF5
+
+// Demo: this file is over 200 KB, but the policy allows it.
